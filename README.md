@@ -33,7 +33,6 @@ src/
 
 ```bash
 npm install
-cp .env.example .env   # fill in your Supabase project URL + anon key
 npm run dev
 ```
 
