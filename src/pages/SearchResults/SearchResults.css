@@ -1,0 +1,26 @@
+.search-results {
+  padding: 48px var(--page-pad) 80px;
+  max-width: var(--content-max);
+  margin: 0 auto;
+}
+
+.search-results__heading {
+  font-size: 1.6rem;
+  letter-spacing: var(--tracking-tight);
+  margin-bottom: 28px;
+}
+
+.search-results__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+.search-results__grid .movie-card {
+  width: 100%;
+}
+
+.search-results__skeleton {
+  aspect-ratio: 2 / 3;
+  width: 100%;
+}

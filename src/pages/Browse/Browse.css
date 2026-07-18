@@ -1,0 +1,72 @@
+.browse {
+  padding: 48px var(--page-pad) 80px;
+  max-width: var(--content-max);
+  margin: 0 auto;
+}
+
+.browse__heading {
+  font-size: 1.8rem;
+  letter-spacing: var(--tracking-tight);
+  margin-bottom: 28px;
+}
+
+.browse__categories {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.browse__category-btn {
+  padding: 10px 20px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--color-border);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+.browse__category-btn.is-active {
+  background: var(--color-accent);
+  color: var(--color-accent-text);
+  border-color: transparent;
+}
+
+.browse__category-btn:not(.is-active):hover {
+  background: var(--color-surface);
+  color: var(--color-text);
+}
+
+.browse__tabs {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 32px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.browse__tab {
+  padding: 10px 2px;
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  border-bottom: 2px solid transparent;
+}
+
+.browse__tab.is-active {
+  color: var(--color-text);
+  border-color: var(--color-text);
+}
+
+.browse__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+.browse__grid .movie-card {
+  width: 100%;
+}
+
+.browse__skeleton {
+  aspect-ratio: 2 / 3;
+  width: 100%;
+}

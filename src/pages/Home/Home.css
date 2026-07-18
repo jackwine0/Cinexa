@@ -1,0 +1,9 @@
+.home {
+  min-height: 100vh;
+}
+
+.home__rows {
+  padding-top: 40px;
+  display: flex;
+  flex-direction: column;
+}
